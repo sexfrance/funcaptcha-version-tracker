@@ -1,7 +1,14 @@
 {
   "roblox_register": {
-    "latest": "4.10.0",
+    "latest": "4.10.1",
     "history": [
+      {
+        "version": "4.10.1",
+        "buildId": "e3c2eabd67703941bd3018061a477f04",
+        "enforcementHash": "e3c2eabd67703941bd3018061a477f04",
+        "timestamp": "2026-12-15T23:34:27.596Z",
+        "url": "https://arkoselabs.roblox.com/v2/A2A14B1D-1AF3-C791-9BBC-EE33CC7A0A6F/api.js"
+      },
       {
         "version": "4.10.0",
         "buildId": "c3d6d58b9b588777743f7d22c3bbc074",
@@ -166,12 +173,19 @@
         "url": "https://arkoselabs.roblox.com/v2/A2A14B1D-1AF3-C791-9BBC-EE33CC7A0A6F/api.js"
       }
     ],
-    "latestBuildId": "c3d6d58b9b588777743f7d22c3bbc074",
-    "latestEnforcementHash": "c3d6d58b9b588777743f7d22c3bbc074"
+    "latestBuildId": "e3c2eabd67703941bd3018061a477f04",
+    "latestEnforcementHash": "e3c2eabd67703941bd3018061a477f04"
   },
   "roblox_login": {
-    "latest": "4.10.0",
+    "latest": "4.10.1",
     "history": [
+      {
+        "version": "4.10.1",
+        "buildId": "e3c2eabd67703941bd3018061a477f04",
+        "enforcementHash": "e3c2eabd67703941bd3018061a477f04",
+        "timestamp": "2026-12-15T23:34:27.659Z",
+        "url": "https://arkoselabs.roblox.com/v2/476068BF-9607-4799-B53D-966BE98E2B81/api.js"
+      },
       {
         "version": "4.10.0",
         "buildId": "c3d6d58b9b588777743f7d22c3bbc074",
@@ -336,8 +350,8 @@
         "url": "https://arkoselabs.roblox.com/v2/476068BF-9607-4799-B53D-966BE98E2B81/api.js"
       }
     ],
-    "latestBuildId": "c3d6d58b9b588777743f7d22c3bbc074",
-    "latestEnforcementHash": "c3d6d58b9b588777743f7d22c3bbc074"
+    "latestBuildId": "e3c2eabd67703941bd3018061a477f04",
+    "latestEnforcementHash": "e3c2eabd67703941bd3018061a477f04"
   },
   "match_login": {
     "latest": "4.8.0",
@@ -496,8 +510,15 @@
     "latestEnforcementHash": "7bfaad520050a583ecb874670763164e"
   },
   "uber_login": {
-    "latest": "4.10.0",
+    "latest": "4.10.1",
     "history": [
+      {
+        "version": "4.10.1",
+        "buildId": "e3c2eabd67703941bd3018061a477f04",
+        "enforcementHash": "e3c2eabd67703941bd3018061a477f04",
+        "timestamp": "2026-12-15T23:34:27.895Z",
+        "url": "https://ak04a6qc.uber.com/v2/30000F36-CADF-490C-929A-C6A7DD8B33C4/api.js"
+      },
       {
         "version": "4.10.0",
         "buildId": "c3d6d58b9b588777743f7d22c3bbc074",
@@ -662,8 +683,8 @@
         "url": "https://ak04a6qc.uber.com/v2/30000F36-CADF-490C-929A-C6A7DD8B33C4/api.js"
       }
     ],
-    "latestBuildId": "c3d6d58b9b588777743f7d22c3bbc074",
-    "latestEnforcementHash": "c3d6d58b9b588777743f7d22c3bbc074"
+    "latestBuildId": "e3c2eabd67703941bd3018061a477f04",
+    "latestEnforcementHash": "e3c2eabd67703941bd3018061a477f04"
   },
   "snapchat_register": {
     "latest": "4.4.2",
@@ -901,8 +922,15 @@
     "latestEnforcementHash": "6b24fdc60569ac7c0c502ba987ca6465"
   },
   "roblox_join": {
-    "latest": "4.10.0",
+    "latest": "4.10.1",
     "history": [
+      {
+        "version": "4.10.1",
+        "buildId": "e3c2eabd67703941bd3018061a477f04",
+        "enforcementHash": "e3c2eabd67703941bd3018061a477f04",
+        "timestamp": "2026-12-15T23:34:27.673Z",
+        "url": "https://arkoselabs.roblox.com/v2/CC30DB96-0C88-4DEB-86E5-6601927ACBB4/api.js"
+      },
       {
         "version": "4.10.0",
         "buildId": "c3d6d58b9b588777743f7d22c3bbc074",
@@ -1051,12 +1079,19 @@
         "url": "https://arkoselabs.roblox.com/v2/CC30DB96-0C88-4DEB-86E5-6601927ACBB4/api.js"
       }
     ],
-    "latestBuildId": "c3d6d58b9b588777743f7d22c3bbc074",
-    "latestEnforcementHash": "c3d6d58b9b588777743f7d22c3bbc074"
+    "latestBuildId": "e3c2eabd67703941bd3018061a477f04",
+    "latestEnforcementHash": "e3c2eabd67703941bd3018061a477f04"
   },
   "roblox_recovery": {
-    "latest": "4.10.0",
+    "latest": "4.10.1",
     "history": [
+      {
+        "version": "4.10.1",
+        "buildId": "e3c2eabd67703941bd3018061a477f04",
+        "enforcementHash": "e3c2eabd67703941bd3018061a477f04",
+        "timestamp": "2026-12-15T23:34:27.711Z",
+        "url": "https://arkoselabs.roblox.com/v2/476068BF-9607-4799-B53D-966BE98E2B81/api.js"
+      },
       {
         "version": "4.10.0",
         "buildId": "c3d6d58b9b588777743f7d22c3bbc074",
@@ -1205,8 +1240,8 @@
         "url": "https://arkoselabs.roblox.com/v2/476068BF-9607-4799-B53D-966BE98E2B81/api.js"
       }
     ],
-    "latestBuildId": "c3d6d58b9b588777743f7d22c3bbc074",
-    "latestEnforcementHash": "c3d6d58b9b588777743f7d22c3bbc074"
+    "latestBuildId": "e3c2eabd67703941bd3018061a477f04",
+    "latestEnforcementHash": "e3c2eabd67703941bd3018061a477f04"
   },
   "adobe_register": {
     "latest": "4.9.0",
